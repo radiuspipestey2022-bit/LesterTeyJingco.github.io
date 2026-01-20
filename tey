@@ -2,28 +2,43 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>Your Business Name</title>
+  <title>Radius Pipes and Fittings | By Tey Jingco</title>
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <style>
     body {
       margin: 0;
-      font-family: Arial, sans-serif;
-      line-height: 1.6;
+      font-family: Arial, Helvetica, sans-serif;
       color: #333;
+      line-height: 1.6;
     }
     header {
-      background: url('https://images.unsplash.com/photo-1521791136064-7986c2920216') center/cover no-repeat;
-      color: white;
-      padding: 100px 20px;
+      background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+      url('https://images.unsplash.com/photo-1581091870627-3f9c99b1c1d1') center/cover no-repeat;
+      color: #fff;
+      padding: 110px 20px;
       text-align: center;
     }
     header h1 {
       font-size: 3em;
+      margin-bottom: 10px;
+    }
+    header p {
+      font-size: 1.2em;
     }
     section {
-      padding: 50px 20px;
-      max-width: 1000px;
+      padding: 60px 20px;
+      max-width: 1100px;
       margin: auto;
+    }
+    h2 {
+      color: #0a4c78;
+      margin-bottom: 20px;
+    }
+    .about, .contact {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 30px;
+      align-items: center;
     }
     .services {
       display: grid;
@@ -31,65 +46,107 @@
       gap: 20px;
     }
     .box {
-      background: #f4f4f4;
-      padding: 20px;
+      background: #f4f6f8;
+      padding: 25px;
       border-radius: 8px;
+      border-left: 5px solid #0a4c78;
     }
     img {
-      max-width: 100%;
+      width: 100%;
       border-radius: 8px;
     }
     footer {
-      background: #222;
-      color: white;
+      background: #0a4c78;
+      color: #fff;
       text-align: center;
-      padding: 20px;
+      padding: 25px 15px;
     }
   </style>
 </head>
 <body>
 
 <header>
-  <h1>Your Business Name</h1>
-  <p>Professional Solutions You Can Trust</p>
+  <h1>Radius Pipes and Fittings</h1>
+  <p>Reliable Pipe & Fitting Solutions • By Tey Jingco</p>
 </header>
 
 <section>
   <h2>About Us</h2>
-  <p>
-    We are a dedicated business providing high-quality services to help our clients
-    achieve their goals. Our team focuses on professionalism, reliability, and results.
-  </p>
-  <img src="https://images.unsplash.com/photo-1556761175-4b46a572b786" alt="Business team">
+  <div class="about">
+    <div>
+      <p>
+        <strong>Radius Pipes and Fittings</strong> is a trusted supplier of high-quality
+        pipes, fittings, and related solutions for residential, commercial, and
+        industrial projects.
+      </p>
+      <p>
+        Led by <strong>Tey Jingco</strong>, we are committed to delivering durable products,
+        dependable service, and expert support to help our clients complete their
+        projects efficiently and successfully.
+      </p>
+    </div>
+    <img src="https://images.unsplash.com/photo-1600697394936-5990ec3f2b90" alt="Pipes and fittings">
+  </div>
 </section>
 
 <section>
-  <h2>Our Services</h2>
+  <h2>Our Products & Services</h2>
   <div class="services">
     <div class="box">
-      <h3>Service One</h3>
-      <p>High-quality service designed to meet your business needs.</p>
+      <h3>Pipes Supply</h3>
+      <p>
+        High-quality pipes suitable for plumbing, construction, and industrial
+        applications.
+      </p>
     </div>
     <div class="box">
-      <h3>Service Two</h3>
-      <p>Reliable and efficient solutions for long-term success.</p>
+      <h3>Pipe Fittings</h3>
+      <p>
+        A wide range of fittings designed for durability, safety, and precision
+        installation.
+      </p>
     </div>
     <div class="box">
-      <h3>Service Three</h3>
-      <p>Customized strategies tailored to your goals.</p>
+      <h3>Custom Solutions</h3>
+      <p>
+        Tailored pipe and fitting solutions to meet specific project requirements.
+      </p>
+    </div>
+    <div class="box">
+      <h3>Consultation & Support</h3>
+      <p>
+        Professional guidance to help you select the right materials for your project.
+      </p>
     </div>
   </div>
 </section>
 
 <section>
+  <h2>Why Choose Us</h2>
+  <div class="services">
+    <div class="box">✔ Quality-tested products</div>
+    <div class="box">✔ Reliable and timely supply</div>
+    <div class="box">✔ Competitive pricing</div>
+    <div class="box">✔ Customer-focused service</div>
+  </div>
+</section>
+
+<section>
   <h2>Contact Us</h2>
-  <p>Email: yourbusiness@email.com</p>
-  <p>Phone: +1 (123) 456-7890</p>
-  <p>Location: Your City, Country</p>
+  <div class="contact">
+    <div>
+      <p><strong>Business Name:</strong> Radius Pipes and Fittings</p>
+      <p><strong>Owner:</strong> Tey Jingco</p>
+      <p><strong>Email:</strong> yourbusiness@email.com</p>
+      <p><strong>Phone:</strong> +1 (123) 456-7890</p>
+      <p><strong>Location:</strong> Your City, Country</p>
+    </div>
+    <img src="https://images.unsplash.com/photo-1581090700227-1e37b190418e" alt="Industrial materials">
+  </div>
 </section>
 
 <footer>
-  <p>© 2026 Your Business Name. All rights reserved.</p>
+  <p>© 2026 Radius Pipes and Fittings | By Tey Jingco</p>
 </footer>
 
 </body>
